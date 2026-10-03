@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0242-valid-anagram) |
 ## String
 |  |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0724-find-pivot-index](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0724-find-pivot-index) |
 ## Prefix Sum
