@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0178-rank-scores](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0178-rank-scores) |
 | [0180-consecutive-numbers](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0180-consecutive-numbers) |
+| [0182-duplicate-emails](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0182-duplicate-emails) |
 | [0595-big-countries](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0595-big-countries) |
 | [0610-triangle-judgement](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0610-triangle-judgement) |
 | [1070-product-sales-analysis-iii](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1070-product-sales-analysis-iii) |
