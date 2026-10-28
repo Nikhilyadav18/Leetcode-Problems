@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0610-triangle-judgement](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0610-triangle-judgement) |
 | [1070-product-sales-analysis-iii](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1070-product-sales-analysis-iii) |
 | [1341-movie-rating](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1341-movie-rating) |
+| [1965-employees-with-missing-information](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1965-employees-with-missing-information) |
 ## Hash Table
 |  |
 | ------- |
