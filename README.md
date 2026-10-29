@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0595-big-countries) |
 | [0601-human-traffic-of-stadium](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0601-human-traffic-of-stadium) |
 | [0610-triangle-judgement](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0610-triangle-judgement) |
+| [0627-swap-sex-of-employees](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0627-swap-sex-of-employees) |
 | [1070-product-sales-analysis-iii](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1070-product-sales-analysis-iii) |
 | [1341-movie-rating](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1341-movie-rating) |
 | [1965-employees-with-missing-information](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1965-employees-with-missing-information) |
