@@ -71,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0009-palindrome-number) |
 | [0231-power-of-two](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0509-fibonacci-number) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2520-count-the-digits-that-divide-a-number) |
 ## Two Pointers
 |  |
 | ------- |
