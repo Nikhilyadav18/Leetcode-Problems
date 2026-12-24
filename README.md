@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Sorting
 |  |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0027-remove-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0724-find-pivot-index](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0724-find-pivot-index) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Prefix Sum
 |  |
@@ -76,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0027-remove-element) |
+| [2108-find-first-palindromic-string-in-the-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 ## Trie
 |  |
 | ------- |
