@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0709-to-lower-case](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0709-to-lower-case) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 ## Sorting
