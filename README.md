@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0724-find-pivot-index) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2108-find-first-palindromic-string-in-the-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
+| [2798-number-of-employees-who-met-the-target](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Prefix Sum
 |  |
 | ------- |
