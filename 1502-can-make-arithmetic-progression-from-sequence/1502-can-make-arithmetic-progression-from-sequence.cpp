@@ -7,7 +7,7 @@ public:
             return true;
         }
         for(int i=2;i<arr.size();i++){
-            if(d != abs(arr[i]-arr[i-1])){
+            if(d != arr[i]-arr[i-1]){
                 return false;
         }
     }
