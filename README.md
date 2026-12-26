@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0627-swap-sex-of-employees](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0627-swap-sex-of-employees) |
 | [1045-customers-who-bought-all-products](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1045-customers-who-bought-all-products) |
 | [1070-product-sales-analysis-iii](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1070-product-sales-analysis-iii) |
+| [1193-monthly-transactions-i](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1193-monthly-transactions-i) |
 | [1341-movie-rating](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1341-movie-rating) |
 | [1683-invalid-tweets](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1683-invalid-tweets) |
 | [1965-employees-with-missing-information](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1965-employees-with-missing-information) |
