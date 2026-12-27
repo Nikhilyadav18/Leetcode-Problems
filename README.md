@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0027-remove-element) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0682-baseball-game) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0009-palindrome-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0231-power-of-two](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0728-self-dividing-numbers) |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0682-baseball-game](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 ## Bracket Sequences
