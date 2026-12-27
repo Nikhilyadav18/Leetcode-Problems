@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2942-find-words-containing-character](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2942-find-words-containing-character) |
 | [3019-number-of-changing-keys](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/3019-number-of-changing-keys) |
+| [3894-traffic-signal-color](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3024-type-of-triangle](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/3024-type-of-triangle) |
 | [3232-find-if-digit-game-can-be-won](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/3232-find-if-digit-game-can-be-won) |
+| [3894-traffic-signal-color](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
@@ -184,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [1441-build-an-array-with-stack-operations](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1441-build-an-array-with-stack-operations) |
 | [2974-minimum-number-game](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/2974-minimum-number-game) |
+| [3894-traffic-signal-color](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Counting Sort
 |  |
 | ------- |
