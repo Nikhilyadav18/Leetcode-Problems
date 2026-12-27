@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## String
 |  |
@@ -112,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0263-ugly-number) |
 | [0509-fibonacci-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 | [0728-self-dividing-numbers](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0728-self-dividing-numbers) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1486-xor-operation-in-an-array) |
 | [1822-sign-of-the-product-of-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1822-sign-of-the-product-of-an-array) |
@@ -183,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
