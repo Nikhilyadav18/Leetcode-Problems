@@ -1,9 +1,9 @@
 class Solution {
 public:
     vector<vector<int>> generate(int numRows) {
-        vector<vector<int>> Ptriangle;
+        vector<vector<int>> Ptriangle(numRows);
         for(int i=0;i<numRows;i++){
-            Ptriangle.push_back({}); // create the inner empty vector
+            //Ptriangle.push_back({}); // create the inner empty vector
            for(int j=0;j<=i;j++){
               if(j==0){
                 Ptriangle[i].push_back(1);
