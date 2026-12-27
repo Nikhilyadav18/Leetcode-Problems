@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0027-remove-element) |
+| [0118-pascals-triangle](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0118-pascals-triangle](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0118-pascals-triangle) |
 | [0509-fibonacci-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
