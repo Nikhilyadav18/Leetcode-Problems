@@ -1,10 +1,19 @@
 class Solution {
 public:
     bool isPowerOfTwo(int n) {
-        int count = 0 ;
-        if(n<=0){
+        int bit_count = 0;
+        if(n<0){
             return false;
         }
-      return ((n & (n-1)) == 0);
+         while(n!=0){
+            if(n&1){
+                bit_count +=1;
+            }
+                n = n>>1;
+         }
+        if(bit_count==1){
+        return true;
+        }
+        return false;
 }
 };
