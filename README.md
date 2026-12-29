@@ -166,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0231-power-of-two) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
+| [1009-complement-of-base-10-integer](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1009-complement-of-base-10-integer) |
 | [1486-xor-operation-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1486-xor-operation-in-an-array) |
 ## Dynamic Programming
 |  |
