@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0001-two-sum) |
 | [0242-valid-anagram](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1207-unique-number-of-occurrences](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1207-unique-number-of-occurrences) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
 | [0242-valid-anagram](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0242-valid-anagram) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0704-binary-search) |
