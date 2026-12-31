@@ -158,6 +158,7 @@ LeetCode practice is an ongoing process, and this repository serves as a record 
 | [0118-pascals-triangle](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0118-pascals-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0215-kth-largest-element-in-an-array) |
+| [0238-product-of-array-except-self](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0682-baseball-game) |
@@ -181,6 +182,7 @@ LeetCode practice is an ongoing process, and this repository serves as a record 
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/Nikhilyadav18/Leetcode-Problems/tree/master/0724-find-pivot-index) |
 ## Divide and Conquer
 |  |
