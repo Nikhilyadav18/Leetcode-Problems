@@ -1,5 +1,88 @@
 # Leetcode-Problems
 A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetCode Solutions
+
+A collection of my solutions to LeetCode problems, maintained to improve problem-solving skills, strengthen Data Structures and Algorithms fundamentals, and prepare for technical interviews.
+
+**LeetCode Profile:** [Nikhil Yadav](https://leetcode.com/)
+
+**GitHub:** [Nikhilyadav18](https://github.com/Nikhilyadav18)
+
+---
+
+## About This Repository
+
+This repository automatically syncs my solved LeetCode problems using **LeetHub v2**.
+
+Solutions are organized by problem topics, making it easier to revisit concepts, track practice, and identify areas for improvement.
+
+## Languages
+
+- C++
+- SQL
+
+## Topics Covered
+
+Problems are organized by LeetCode topic tags. Some of the areas I practise include:
+
+- Arrays and Hashing
+- Strings
+- Two Pointers
+- Binary Search
+- Sorting
+- Linked Lists
+- Stacks and Queues
+- Trees and Binary Trees
+- Graphs
+- Dynamic Programming
+- Greedy Algorithms
+- Mathematics
+- Database / SQL
+
+*The topic list evolves as I solve more problems.*
+
+## Repository Structure
+
+Each problem has its own directory, generally named using its LeetCode problem ID and title.
+
+```text
+Leetcode-Problems/
+│
+├── problem-id-problem-name/
+│   ├── solution files
+│   └── README.md (where generated)
+│
+├── stats.json
+└── README.md
+```
+
+## My Approach
+
+For each problem, I focus on:
+
+1. Understanding the problem and constraints.
+2. Identifying a suitable data structure or algorithm.
+3. Developing a correct solution.
+4. Improving time and space complexity where possible.
+5. Learning from edge cases and alternative approaches.
+
+## Progress
+
+This repository is continuously updated as I solve more problems.
+
+LeetCode practice is an ongoing process, and this repository serves as a record of that learning journey.
+
+---
+
+## Tools
+
+- [LeetCode](https://leetcode.com/)
+- [GitHub](https://github.com/)
+- [LeetHub v2](https://github.com/raphaelheinz/LeetHub-2.0)
+
+---
+
+*This repository is intended for learning, practice, and interview preparation.*
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
