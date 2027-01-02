@@ -2,12 +2,12 @@
 with cte as (
 select 
       * , 
-      min(year) over(partition by product_id order by year) as first_year
+      dense_rank() over(partition by product_id order by year) as ranks
 from sales)
 select 
       product_id,
-      first_year,
+      year as first_year,
       quantity,
       price 
 from cte 
-where year = first_year;
+where ranks = 1;
